@@ -6,11 +6,12 @@
 | Datos de MPFB distribuidos con Anny 0.6.2 | NAVER Corporation y MakeHuman | Apache 2.0 y CC0 1.0 |
 | Captura de movimiento: porte, marcha y carrera | [The 100STYLE Dataset](https://www.ianxmason.com/100style/), Ian Mason, David Mason. Adaptado al esqueleto del juego | CC BY 4.0 |
 | Captura de movimiento: carrera, risa, reverencia y baile | [mocap.cs.cmu.edu](https://mocap.cs.cmu.edu/), Carnegie Mellon University, con fondos de NSF EIA-0196217 | Uso libre |
+| Texturas escaneadas de suelos, rocas, cortezas, muros y tejados | [Poly Haven](https://polyhaven.com) | CC0 1.0 |
 | Animación de armas, hechizos, golpes y caídas | [Quaternius](https://quaternius.com) | CC0 1.0 |
 | Iconos de la interfaz | [game-icons.net](https://game-icons.net): Lorc, Delapouite y colaboradores | CC BY 3.0 |
 | Tipografía Alegreya, Alegreya Sans y Alegreya SC | Juan Pablo del Peral, Huerta Tipográfica | SIL OFL 1.1 |
 | three.js, postprocessing, n8ao, ws, pg | Sus autores | MIT, Zlib, CC0 y otras permisivas |
 
-Todo lo demás (armaduras, criaturas, ciudad, torres, interiores, texturas, cielos y portada) se modeló y renderizó para este juego.
+Todo lo demás (armaduras, criaturas, ciudad, torres, interiores, vegetación, las demás texturas, cielos y portada) se modeló y renderizó para este juego.
 
 The Times War toma ideas de mecánicas de juego de Log Horizon y Overlord. No usa sus nombres, personajes, textos ni arte, y no está afiliado a sus autores ni editoriales.
