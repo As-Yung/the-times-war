@@ -1,0 +1,13 @@
+# Créditos y licencias
+
+| Recurso | Autoría | Licencia |
+|---|---|---|
+| Malla humana, morfologías, pieles, pelo y ropa base | MakeHuman: Data Collection AB, Joel Palmius, Jonas Hauquier. Comunidad: Margaret Toigo, Elvaerwyn, culturalibre, RehmanPolanski, aethelraed, mindfront, wdg | CC0 1.0 |
+| Datos de MPFB distribuidos con Anny 0.6.2 | NAVER Corporation y MakeHuman | Apache 2.0 y CC0 1.0 |
+| Iconos de la interfaz | [game-icons.net](https://game-icons.net): Lorc, Delapouite y colaboradores | CC BY 3.0 |
+| Tipografía Alegreya, Alegreya Sans y Alegreya SC | Juan Pablo del Peral, Huerta Tipográfica | SIL OFL 1.1 |
+| three.js, postprocessing, n8ao, ws, pg | Sus autores | MIT, Zlib, CC0 y otras permisivas |
+
+Todo lo demás (armaduras, criaturas, ciudad, torres, interiores, texturas, cielos y portada) se modeló y renderizó para este juego.
+
+The Times War toma ideas de mecánicas de juego de Log Horizon y Overlord. No usa sus nombres, personajes, textos ni arte, y no está afiliado a sus autores ni editoriales.
