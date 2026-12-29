@@ -1,0 +1,1 @@
+export{G as BIOMES}from"./src-DYTaBVrK.js";
