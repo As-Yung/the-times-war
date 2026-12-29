@@ -1,0 +1,1 @@
+export{k as BIOMES}from"./src-CUZw7U-L.js";
