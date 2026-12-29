@@ -1,0 +1,1 @@
+export{B as BIOMES}from"./src-C6s60tFT.js";
