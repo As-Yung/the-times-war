@@ -10,6 +10,7 @@
 | Animación de armas, hechizos, golpes y caídas | [Quaternius](https://quaternius.com) | CC0 1.0 |
 | Iconos de la interfaz | [game-icons.net](https://game-icons.net): Lorc, Delapouite y colaboradores | CC BY 3.0 |
 | Tipografía Alegreya, Alegreya Sans y Alegreya SC | Juan Pablo del Peral, Huerta Tipográfica | SIL OFL 1.1 |
+| Tipografía Exo 2 | Natanael Gama, The Exo 2 Project Authors | SIL OFL 1.1 |
 | three.js, postprocessing, n8ao, ws, pg | Sus autores | MIT, Zlib, CC0 y otras permisivas |
 
 Todo lo demás (armaduras, criaturas, ciudad, torres, interiores, vegetación, las demás texturas, cielos y portada) se modeló y renderizó para este juego.
