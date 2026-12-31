@@ -1,5 +1,5 @@
 // Guarda modelos y texturas para que el juego abra rápido y resista cortes de red. El código siempre se pide primero a la red.
-const C = 'ttw-139ebe5b34';
+const C = 'ttw-af76f95c50';
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== C && !x.startsWith('ttw-tr-')).map(x => caches.delete(x)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
