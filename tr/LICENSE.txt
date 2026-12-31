@@ -1,0 +1,3 @@
+The files in this folder are distributed unmodified (models re-compressed with gzip) under the Mozilla Public License 2.0.
+https://mozilla.org/MPL/2.0/
+Source: https://github.com/browsermt/bergamot-translator (v0.4.9) and https://github.com/mozilla/firefox-translations-models
