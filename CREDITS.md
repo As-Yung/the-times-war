@@ -11,8 +11,12 @@
 | Iconos de la interfaz | [game-icons.net](https://game-icons.net): Lorc, Delapouite y colaboradores | CC BY 3.0 |
 | Tipografía Alegreya, Alegreya Sans y Alegreya SC | Juan Pablo del Peral, Huerta Tipográfica | SIL OFL 1.1 |
 | Tipografía Exo 2 | Natanael Gama, The Exo 2 Project Authors | SIL OFL 1.1 |
+<<<<<<< HEAD
+| Interpretación de la música, a partir de temas y guiones propios | [ACE-Step 1.5](https://huggingface.co/ACE-Step/Ace-Step1.5), ACE Studio y StepFun | MIT |
+=======
 | Traductor del chat (`tr/`): programa sin cambios de [Bergamot](https://browser.mt), paquete `@browsermt/bergamot-translator` 0.4.9 | Universidad de Edimburgo, Mozilla y el proyecto Bergamot | MPL 2.0 |
 | Modelos de traducción español e inglés (`tr/*.gz`), sin cambios salvo la compresión | Proyecto Bergamot y Mozilla | MPL 2.0 |
+>>>>>>> origin/main
 | three.js, postprocessing, n8ao, ws, pg | Sus autores | MIT, Zlib, CC0 y otras permisivas |
 
 Todo lo demás (armaduras, criaturas, ciudad, torres, interiores, vegetación, las demás texturas, cielos y portada) se modeló y renderizó para este juego.
